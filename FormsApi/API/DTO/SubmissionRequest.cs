@@ -1,0 +1,1 @@
+public record SubmissionRequest(string Type, Dictionary<string, object> Data);

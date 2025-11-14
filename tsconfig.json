@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "outDir": "dist", // куда складывать JS
+    "rootDir": "src", // исходники
+    "strict": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "target": "ESNext",
+    "esModuleInterop": true,
+    "allowJs": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue"]
+}
